@@ -122,11 +122,11 @@ class AboutScreen extends StatelessWidget {
                 style: TextStyle(fontWeight: FontWeight.w600),
               ),
               subtitle: const Text(
-                'github.com/yourusername/electricity-bill-estimator',
+                'https://github.com/rahoz-ahmad/electricity_bill_estimator.git',
               ), // ← REPLACE
               trailing: const Icon(Icons.open_in_new, color: AppTheme.primary),
               onTap: () => _launchUrl(
-                'https://github.com/yourusername/electricity-bill-estimator',
+                'https://github.com/rahoz-ahmad/electricity_bill_estimator.git',
               ), // ← REPLACE
             ),
           ),
